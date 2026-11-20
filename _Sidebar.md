@@ -1,0 +1,5 @@
+- **[Home (EN)](Home)**
+- **[KubeJS Guide (EN)](KubeJS-Guide)**
+- ---
+- **[首页（中文）](Home-zh_CN)**
+- **[KubeJS 教程（中文）](KubeJS-Guide-zh_CN)**
